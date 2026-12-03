@@ -1,0 +1,64 @@
+{
+	"id": "37f7b4eb-d3c7-435f-9ff9-b72bef11c255",
+	"name": "QA",
+	"values": [
+		{
+			"key": "url_qa_env",
+			"value": "http://localhost:3000",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "userid_qa_env",
+			"value": "1",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "id",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "gfghfhjfhjfhj_qa_env",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "useremail_env",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "username_env",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "goRestId",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "orderId",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "studentId_qa_env",
+			"value": "X_FagXd5CrE",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"color": null,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-12-03T09:12:49.353Z",
+	"_postman_exported_using": "Postman/12.39.3"
+}

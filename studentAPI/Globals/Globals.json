@@ -1,0 +1,21 @@
+{
+	"id": "13cb13ff-5300-4186-8efa-2b608e1a251a",
+	"values": [
+		{
+			"key": "url_global",
+			"value": "http://localhost:3000",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "goTestUrl_global",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"name": "Work3.0 Globals",
+	"_postman_variable_scope": "globals",
+	"_postman_exported_at": "2026-12-03T09:12:14.555Z",
+	"_postman_exported_using": "Postman/12.39.3"
+}
